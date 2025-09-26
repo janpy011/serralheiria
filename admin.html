@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Admin - Bandeirantes Serralheria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-bg">
+    <div class="admin-login" id="adminLogin">
+        <h2>Painel Administrativo</h2>
+        <form id="loginForm">
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" required>
+            <button type="submit" class="cta">Entrar</button>
+        </form>
+    </div>
+    <div class="admin-panel" id="adminPanel" style="display:none;">
+        <h2>Gerenciar Galeria</h2>
+        <form id="addFotoForm">
+            <input type="text" id="descFoto" placeholder="Descrição" required>
+            <select id="catFoto">
+                <option value="estruturas">Estruturas Metálicas</option>
+                <option value="portoes">Portões</option>
+                <option value="corrimaos">Corrimãos</option>
+                <option value="soldagem">Soldagem</option>
+            </select>
+            <input type="text" id="urlFoto" placeholder="URL da Imagem" required>
+            <button type="submit" class="cta">Adicionar Foto</button>
+        </form>
+        <div id="fotosAdmin"></div>
+        <button id="logoutBtn" class="cta" style="margin-top:2rem;">Sair</button>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandeirantes Serralheria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/img/bandeirantes_icone.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="particles-bg"></canvas>
+    <header>
+        <a href="admin.html" class="admin-gear" title="Painel Admin">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 7 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 5 15.9a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 5.1a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09c0 .66.38 1.26 1 1.51a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9c.66 0 1.26.38 1.51 1H21a2 2 0 0 1 0 4h-.09c-.66 0-1.26.38-1.51 1z"/></svg>
+        </a>
+        <div class="logo">Bandeirantes Serralheria <img src="assets/img/bandeirantes_icone.png" width="70px" alt="logo"></div>
+        <nav class="nav-principal">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="menu-hamburger" id="menuHamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="banner">
+            <div class="banner-conteudo">
+                <h1>Excelência em Serralheria</h1>
+                <p>Estruturas Metálicas, Portões, Corrimãos e muito mais.</p>
+                <a href="#contato" class="cta">Solicite um Orçamento</a>
+            </div>
+        </section>
+        <section id="servicos" class="container">
+            <h2>Serviços</h2>
+            <div class="servicos-lista">
+                <div class="servico-item">
+                    <h3>Estruturas Metálicas</h3>
+                    <p>Projetos sob medida para galpões, mezaninos, coberturas e estruturas industriais.</p>
+                </div>
+                <div class="servico-item">
+                    <h3>Portões</h3>
+                    <p>Portões de correr, basculantes, automáticos e manuais, com acabamento de alta qualidade.</p>
+                </div>
+                <div class="servico-item">
+                    <h3>Corrimãos e Guarda-corpos</h3>
+                    <p>Segurança e design para escadas, sacadas e áreas externas, em aço carbono ou inox.</p>
+                </div>
+                <div class="servico-item">
+                    <h3>Soldagem Especializada</h3>
+                    <p>Serviços de solda MIG, TIG e eletrodo para manutenção e fabricação.</p>
+                </div>
+                <div class="servico-item">
+                    <h3>Outros Serviços</h3>
+                    <p>Grades, portinholas, suportes, estruturas personalizadas e soluções industriais.</p>
+                </div>
+            </div>
+        </section>
+        <section id="galeria" class="container">
+            <h2>Galeria de Projetos</h2>
+            <div class="galeria-filtros">
+                <button class="filtro-btn active" data-categoria="todas">Todas</button>
+                <button class="filtro-btn" data-categoria="estruturas">Estruturas Metálicas</button>
+                <button class="filtro-btn" data-categoria="portoes">Portões</button>
+                <button class="filtro-btn" data-categoria="corrimaos">Corrimãos</button>
+                <button class="filtro-btn" data-categoria="soldagem">Soldagem</button>
+            </div>
+            <div class="galeria-lista" id="galeriaLista">
+                <!-- Fotos dinâmicas serão carregadas aqui -->
+            </div>
+        </section>
+        <section class="chatbot-central" id="chatbotCentral">
+            <div class="whatsapp-chat chatbot-grande" id="whatsappChatCentral">
+                <div class="chat-header">Atendimento Bandeirantes</div>
+                <div class="chat-body" id="chatBodyCentral">
+                    <div class="msg bot">Olá! Como posso ajudar? <br><small>(Palavras-chave: Orçamento, Soldagem, Portão, Endereço)</small></div>
+                </div>
+                <form id="chatFormCentral" class="chat-form">
+                    <input type="text" id="chatInputCentral" placeholder="Digite sua mensagem..." autocomplete="off" required>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </section>
+        <section id="contato" class="container">
+            <h2>Contato e Localização</h2>
+            <div class="contato-flex">
+                <form class="form-contato" autocomplete="off">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" required>
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+                    <button type="submit" class="cta">Enviar</button>
+                </form>
+                <div class="info-contato">
+                    <p><strong>Endereço:</strong> Av. Industrial, 1234 - Centro, Cidade/UF</p>
+                    <p><strong>Telefone:</strong> <a href="tel:+5511999999999">(11) 99999-9999</a></p>
+                    <p><strong>WhatsApp:</strong> <a href="https://wa.me/5511999999999" target="_blank">(11) 99999-9999</a></p>
+                    <p><strong>E-mail:</strong> <a href="mailto:contato@bandeirantesserralheria.com">contato@bandeirantesserralheria.com</a></p>
+                    <div class="mapa">
+                        <iframe src="https://www.google.com/maps?q=-23.55052,-46.633308&z=15&output=embed" width="100%" height="180" style="border:0; border-radius:8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <span>&copy; 2025 Bandeirantes Serralheria</span>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
